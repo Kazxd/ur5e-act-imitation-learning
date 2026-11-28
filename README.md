@@ -174,3 +174,7 @@ python scripts/make_demo.py --ckpt outputs/act_ur5e/checkpoints/last/pretrained_
   RSS 2023. arXiv:2304.13705
 - [LeRobot](https://github.com/huggingface/lerobot), [MuJoCo](https://mujoco.org),
   [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) (UR5e and Robotiq 2F-85 models)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
