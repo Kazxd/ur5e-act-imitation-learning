@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 import mujoco
 import pygame
-from scripts.env import UR5eGraspEnv
+from env import UR5eGraspEnv
 
 # ---- gamepad mapping (edit to match gamepad_test.py) ----
 AX_X, AX_Y, AX_Z, AX_GRIP = 1, 0, 4, 5     # stick up = +x, stick right = -y (flip signs below if reversed)

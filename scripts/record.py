@@ -7,8 +7,8 @@ import numpy as np
 import cv2
 import pygame
 from lerobot.datasets.lerobot_dataset import LeRobotDataset
-from scripts.env import UR5eGraspEnv
-import scripts.teleop as T
+from env import UR5eGraspEnv
+import teleop as T
 
 REPO = "local/ur5e_grasp"
 ROOT = Path(__file__).parent / "datasets" / "ur5e_grasp"

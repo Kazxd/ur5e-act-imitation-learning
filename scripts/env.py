@@ -3,7 +3,7 @@ import numpy as np
 import mujoco
 import gymnasium as gym
 from gymnasium import spaces
-from scripts.scene import build_model, reset_to_home
+from scene import build_model, reset_to_home
 
 CUBE_X = (0.42, 0.58)
 CUBE_Y = (-0.10, 0.10)

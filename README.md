@@ -159,6 +159,17 @@ python scripts/eval.py --ckpt outputs/act_ur5e/checkpoints/last/pretrained_model
 python scripts/make_demo.py --ckpt outputs/act_ur5e/checkpoints/last/pretrained_model --n 5
 ```
 
+## Pretrained weights and data
+
+- Policy: https://huggingface.co/Kazxd/act-ur5e-grasp
+- Demonstrations: https://huggingface.co/datasets/Kazxd/ur5e-grasp-demos
+
+Evaluate without training anything:
+
+    hf download Kazxd/act-ur5e-grasp --local-dir model
+    python scripts/eval.py --ckpt model --episodes 100 --n_action_steps 50 --seed0 5000
+
+
 ## Lessons learned
 
 - Interrupting the recorder with Ctrl+C left Parquet files without footers and cost an entire recording session.
