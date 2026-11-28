@@ -1,0 +1,10 @@
+__pycache__/
+.vscode/
+datasets/
+outputs/
+eval_videos*/
+mujoco_menagerie/
+*.log
+MUJOCO_LOG.TXT
+*.mp4
+!demo.mp4

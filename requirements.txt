@@ -1,0 +1,16 @@
+# Versions actually used for this project (Python 3.12.16, Ubuntu, conda env "lerobot").
+# Only packages I saw in the logs are pinned. Run `pip freeze > requirements-lock.txt`
+# in your env to capture every transitive version exactly.
+#
+# LeRobot 0.7.1 was installed from source (editable), not from PyPI:
+#   git clone https://github.com/huggingface/lerobot.git
+#   cd lerobot && pip install -e ".[dataset,training]"
+# If you want exact reproducibility, record the commit: `git -C lerobot rev-parse HEAD`
+
+mujoco==4.0.1
+gymnasium==1.4.0
+pygame==2.6.1
+# GUI build of OpenCV is needed for the live camera window (headless build has no imshow).
+# If cv2.imshow fails: pip uninstall -y opencv-python opencv-python-headless && pip install opencv-python
+opencv-python
+numpy
