@@ -8,3 +8,4 @@ mujoco_menagerie/
 MUJOCO_LOG.TXT
 *.mp4
 !demo.mp4
+cam_*.png

@@ -104,7 +104,6 @@ launch-testing==3.4.11
 launch-testing-ros==0.26.12
 launch-xml==3.4.11
 launch-yaml==3.4.11
--e git+https://github.com/huggingface/lerobot.git@e5be0c16be1df4ae004abb4167842a7456c4cd54#egg=lerobot
 lifecycle-msgs==2.0.4
 logging-demo==0.33.11
 map-msgs==2.4.1
