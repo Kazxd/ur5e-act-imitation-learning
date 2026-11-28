@@ -15,7 +15,7 @@ import torch
 import cv2
 from lerobot.policies.act.modeling_act import ACTPolicy
 from lerobot.policies.factory import make_pre_post_processors
-from env import UR5eGraspEnv
+from scripts.env import UR5eGraspEnv
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--ckpt", required=True)

@@ -7,11 +7,11 @@ import numpy as np
 import cv2
 import pygame
 from lerobot.datasets.lerobot_dataset import LeRobotDataset
-from env import UR5eGraspEnv
-import teleop as T
+from scripts.env import UR5eGraspEnv
+import scripts.teleop as T
 
 REPO = "local/ur5e_grasp"
-ROOT = Path(__file__).resolve().parent.parent / "datasets" / "ur5e_grasp"
+ROOT = Path(__file__).parent / "datasets" / "ur5e_grasp"
 TASK = "Pick up the red cube and lift it 10 cm"
 STATE_NAMES = ["pan", "lift", "elbow", "wrist1", "wrist2", "wrist3", "gripper"]
 

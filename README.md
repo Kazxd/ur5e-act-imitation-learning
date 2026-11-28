@@ -7,6 +7,12 @@ autonomously.
 
 **Result: 95/100 successful autonomous grasps (95.0%, 95% CI about 91% to 99%) on held-out random seeds.**
 
+### ACT policy rollout
+
+The trained ACT policy controlling the UR5e robot:
+
+![ACT policy applied to the UR5e robot](demo.gif)
+
 ## Pipeline
 
 ```
@@ -27,6 +33,13 @@ autonomously.
 | 4. Training | `lerobot-train` | ACT, chunk size 50, 30k steps. |
 | 5. Evaluation | `scripts/eval.py` | Runs the policy autonomously, counts successes, saves failure videos. |
 | 6. Demo | `scripts/make_demo.py` | Renders a highlight video of successful policy rollouts. |
+
+
+### Joystick gamepad control
+
+UR5e arm controlled with a joystick gamepad:
+
+![Joystick-controlled UR5e arm](joystickControl.gif)
 
 ## Task definition
 
